@@ -1,0 +1,7 @@
+﻿"Check","Value","Status","Details"
+"Windows Firewall","All profiles enabled","PASS","Domain, Private and Public profiles are enabled."
+"Microsoft Defender","Antivirus and real-time protection enabled","PASS","Both queried properties are enabled."
+"Windows Update","Startup Manual; state Stopped","PASS","Service is not disabled; stopped state alone is not necessarily a fault."
+"User Account Control","Enabled","PASS","EnableLUA is set to 1."
+"Remote Desktop","Disabled","PASS","Incoming Remote Desktop connections are disabled by this setting."
+"Guest Account","Disabled","PASS","Built-in Guest account is disabled."
